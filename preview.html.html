@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Naya Rishta VIP Profiles</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+header{
+background:#111827;
+color:white;
+text-align:center;
+padding:20px;
+}
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:15px;
+padding:20px;
+}
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+.content{
+padding:15px;
+}
+.content h3{
+margin:0;
+color:#111827;
+}
+.content p{
+margin:4px 0;
+font-size:14px;
+}
+.btn{
+display:block;
+text-align:center;
+background:#25D366;
+color:white;
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>💍 Naya Rishta VIP Profiles</h1>
+</header>
+
+<div class="container" id="profiles"></div>
+
+<script>
+
+const data = [
+["Ayesha Khan",23,"Lahore","5.4","Unmarried","Teacher"],
+["Sana Malik",24,"Islamabad","5.3","Unmarried","Doctor"],
+["Fatima Noor",22,"Karachi","5.5","Unmarried","Student"],
+["Hira Shah",26,"Multan","5.6","Divorced","Banker"],
+["Areeba Khan",21,"Gujranwala","5.3","Unmarried","Student"],
+["Zainab Ali",27,"Lahore","5.5","Married","Teacher"],
+["Mahnoor Malik",23,"Sialkot","5.4","Unmarried","Housewife"],
+["Hania Rajput",24,"Karachi","5.2","Unmarried","Counselor"],
+["Aiman Sheikh",22,"Lahore","5.4","Unmarried","Freelancer"],
+["Noor Fatima",25,"Islamabad","5.5","Married","Manager"],
+["Sana Khan",23,"Lahore","5.3","Unmarried","Student"],
+["Ayesha Ali",24,"Multan","5.4","Unmarried","Teacher"],
+["Fatima Shah",22,"Karachi","5.5","Unmarried","Student"],
+["Hira Khan",26,"Lahore","5.6","Divorced","Banker"],
+["Zoya Malik",21,"Sialkot","5.2","Unmarried","Student"],
+["Hania Shah",23,"Islamabad","5.3","Unmarried","Freelancer"],
+["Mahnoor Ali",24,"Gujranwala","5.4","Married","Teacher"],
+["Areeba Sheikh",22,"Karachi","5.5","Unmarried","Counselor"],
+["Zainab Khan",25,"Lahore","5.6","Married","Manager"],
+["Noor Khan",23,"Multan","5.4","Unmarried","Private Job"],
+["Sana Malik",24,"Lahore","5.3","Unmarried","Student"],
+["Ayesha Khan",22,"Islamabad","5.4","Unmarried","Freelancer"],
+["Fatima Noor",25,"Karachi","5.5","Divorced","Banker"],
+["Hira Shah",23,"Sialkot","5.4","Unmarried","Teacher"],
+["Zoya Ali",22,"Lahore","5.3","Unmarried","Student"],
+["Areeba Khan",24,"Multan","5.5","Married","Counselor"],
+["Hania Malik",23,"Karachi","5.4","Unmarried","Student"],
+["Mahnoor Khan",25,"Lahore","5.6","Married","Manager"],
+["Zainab Malik",22,"Islamabad","5.3","Unmarried","Freelancer"],
+["Noor Fatima",24,"Gujranwala","5.4","Unmarried","Teacher"],
+["Aliza Shah",23,"Lahore","5.5","Widow","Business"]
+];
+
+let output = "";
+
+data.forEach((p, i) => {
+output += `
+<div class="card">
+<img src="img (${i+1}).jpg">
+<div class="content">
+<h3>${p[0]}</h3>
+<p><b>Age:</b> ${p[1]}</p>
+<p><b>City:</b> ${p[2]}</p>
+<p><b>Height:</b> ${p[3]}</p>
+<p><b>Status:</b> ${p[4]}</p>
+<p><b>Profession:</b> ${p[5]}</p>
+<a class="btn" href="https://wa.me/923046344674">WhatsApp</a>
+</div>
+</div>
+`;
+});
+
+document.getElementById("profiles").innerHTML = output;
+
+</script>
+
+</body>
+</html>
